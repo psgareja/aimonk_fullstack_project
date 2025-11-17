@@ -1,0 +1,9 @@
+-- MySQL schema for AIMonk Nested Tags Tree
+CREATE DATABASE IF NOT EXISTS aimonk CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE aimonk;
+
+CREATE TABLE IF NOT EXISTS trees (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  tree_json JSON NOT NULL,
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
